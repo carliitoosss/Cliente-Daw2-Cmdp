@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f0f4f8;
+    color: #172a43;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+    max-width: 46rem;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 1rem;
+}
+
+h1,
+h2 {
+    line-height: 1.2;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    padding: .65rem .85rem;
+    margin: .4rem 0;
+    border: 1px solid #c8d6e4;
+    border-radius: .5rem;
+    background: #f7fafc;
+}
+
+button,
+input,
+select {
+    font: inherit;
+    border: 1px solid #647b90;
+    border-radius: .4rem;
+    padding: .45rem .7rem;
+}
+
+button {
+    cursor: pointer;
+    background: #155e63;
+    color: white;
+}
+
+button:hover {
+    background: #0e4549;
+}
+
+:focus-visible {
+    outline: 3px solid #b04c00;
+    outline-offset: 3px;
+}
+
+[hidden] {
+    display: none;
+}
+
+@media (max-width: 48rem) {
+    main {
+        margin: .75rem;
+        padding: 1rem;
+    }
+}
+
+#talleres li,
+#reservas li {
+    cursor: pointer;
+}
+
+#talleres li:hover,
+#reservas li:hover {
+    border-color: #155e63;
+}
+
+li.marcado {
+    background: #d3f0e2;
+    border-color: #17684d;
+}
+
+#detalle {
+    padding: .6rem .8rem;
+    background: #e8f0fa;
+    border-radius: .4rem;
+}
+
+#resumen {
+    font-weight: bold;
+}

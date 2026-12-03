@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="biblioteca.js" defer></script>
+</head>
+<body>
+  <main>
+<h1>Biblioteca</h1>
+<label for="filtro">Mostrar</label>
+<select id="filtro">
+  <option value="todos">Todos</option>
+  <option value="disponibles">Disponibles</option>
+  <option value="prestados">Prestados</option>
+</select>
+<ul id="libros">
+  <li data-autor="Ana Ruiz"><button type="button" class="titulo">El puente de papel</button><button type="button" class="btn-prestar">Prestar</button></li>
+  <li data-autor="Luis Mora"><button type="button" class="titulo">El mapa del viento</button><button type="button" class="btn-prestar">Prestar</button></li>
+  <li data-autor="Eva León"><button type="button" class="titulo">La última estación</button><button type="button" class="btn-prestar">Prestar</button></li>
+</ul>
+<section aria-labelledby="encabezadoDetalle">
+  <h2 id="encabezadoDetalle">Detalle</h2>
+  <p id="detalle" aria-live="polite">Selecciona un título para ver su autor.</p>
+</section>
+  </main>
+</body>
+</html>

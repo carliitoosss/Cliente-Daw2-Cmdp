@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talleres de una feria</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="talleres.js" defer></script>
+</head>
+<body>
+  <main>
+<h1>Talleres de una feria</h1>
+<h2>Catálogo</h2>
+<ul id="talleres">
+  <li data-codigo="ROB" data-minutos="45">Robótica</li>
+  <li data-codigo="FOT" data-minutos="60">Fotografía</li>
+  <li data-codigo="CER" data-minutos="30">Cerámica</li>
+  <li data-codigo="RAD">Radio</li>
+</ul>
+<p id="detalle">Pasa el ratón sobre un taller</p>
+<button type="button" id="btnReservar">Reservar marcados</button>
+<button type="button" id="btnBorrar">Borrar marcados</button>
+<h2>Reservas</h2>
+<ul id="reservas"></ul>
+<p id="resumen" aria-live="polite"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de reproducción</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="reproduccion.js" defer></script>
+</head>
+<body>
+  <main>
+<h1>Lista de reproducción</h1>
+<label for="tituloCancion">Título</label>
+<div class="controles">
+  <input id="tituloCancion" type="text">
+  <button type="button" id="btnAnadir">Añadir</button>
+</div>
+<ul id="canciones">
+  <li><span>Luz de invierno</span><button type="button" class="btn-reproducida">Reproducida</button></li>
+  <li><span>Horizonte</span><button type="button" class="btn-reproducida">Reproducida</button></li>
+</ul>
+<p id="estado" aria-live="polite"></p>
+<button type="button" id="btnQuitar">Quitar reproducidas</button>
+  </main>
+</body>
+</html>
