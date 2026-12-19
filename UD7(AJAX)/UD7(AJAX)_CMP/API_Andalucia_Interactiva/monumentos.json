@@ -262,5 +262,27 @@
         "descripcion": "Conjunto fortificado integrado en la historia medieval de Niebla.",
         "duracion": 65,
         "imagen": "img/monumento-24.webp"
+    },
+    {
+        "id": 25,
+        "nombre": "Giraldillo",
+        "provincia": "Sevilla",
+        "localidad": "asda",
+        "categoria": "Museo",
+        "epoca": "Edad Media",
+        "descripcion": "Asfafsqjagbaj",
+        "duracion": 124,
+        "imagen": "img/sin-imagen.svg"
+    },
+    {
+        "id": 26,
+        "nombre": "asaffa",
+        "provincia": "Cádiz",
+        "localidad": "asgffsa",
+        "categoria": "Monasterio",
+        "epoca": "Contemporánea",
+        "descripcion": "asgfasfas",
+        "duracion": 124,
+        "imagen": "uploads/monumento-26.png"
     }
 ]
