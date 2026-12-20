@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta de monumentos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="js/alta_monumentos.js" defer></script>
+</head>
+<body>
+    <main class="container my-4">
+        <h1 class="mb-4">Alta de monumentos</h1>
+        <div class="row g-4">
+            <section class="col-lg-6">
+                <h2 class="h4">Alta sin imagen (JSON)</h2>
+                <form id="formularioJSON" method="post">
+            <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="json-nombre">Nombre del monumento</label>
+                    <input class="form-control" id="json-nombre" name="nombre" type="text" required></div>
+                <div class="col-md-6"><label class="form-label" for="json-provincia">Provincia</label>
+                    <select class="form-select" id="json-provincia" name="provincia" required>
+                        <option value="">Selecciona una provincia</option>
+                        <option value="Almería">Almería</option>
+                        <option value="Cádiz">Cádiz</option>
+                        <option value="Córdoba">Córdoba</option>
+                        <option value="Granada">Granada</option>
+                        <option value="Huelva">Huelva</option>
+                        <option value="Jaén">Jaén</option>
+                        <option value="Málaga">Málaga</option>
+                        <option value="Sevilla">Sevilla</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="json-localidad">Localidad</label>
+                    <input class="form-control" id="json-localidad" name="localidad" type="text" required></div>
+                <div class="col-md-6"><label class="form-label" for="json-categoria">Categoría</label>
+                    <select class="form-select" id="json-categoria" name="categoria" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="Fortaleza">Fortaleza</option>
+                        <option value="Jardín">Jardín</option>
+                        <option value="Monasterio">Monasterio</option>
+                        <option value="Museo">Museo</option>
+                        <option value="Palacio">Palacio</option>
+                        <option value="Plaza">Plaza</option>
+                        <option value="Puente">Puente</option>
+                        <option value="Templo">Templo</option>
+                        <option value="Torre">Torre</option>
+                        <option value="Yacimiento">Yacimiento</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="json-epoca">Época histórica</label>
+                    <select class="form-select" id="json-epoca" name="epoca" required>
+                        <option value="">Selecciona una época</option>
+                        <option value="Antigüedad">Antigüedad</option>
+                        <option value="Contemporánea">Contemporánea</option>
+                        <option value="Edad Media">Edad Media</option>
+                        <option value="Edad Moderna">Edad Moderna</option>
+                        <option value="Prehistoria">Prehistoria</option>
+                        <option value="Siglo XX">Siglo XX</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="json-duracion">Duración de la visita (minutos)</label>
+                    <input class="form-control" id="json-duracion" name="duracion" type="number" min="1" step="1" required></div>
+                <div class="col-12"><label class="form-label" for="json-descripcion">Descripción</label>
+                    <textarea class="form-control" id="json-descripcion" name="descripcion" rows="3" required></textarea></div>
+                    </div>
+                    <button class="btn btn-primary mt-3" type="submit">Registrar monumento</button>
+                </form>
+                <p id="estadoJSON" class="mt-3" role="status"></p>
+            </section>
+            <section class="col-lg-6">
+                <h2 class="h4">Alta con imagen (FormData)</h2>
+                <form id="formularioFormData" method="post" enctype="multipart/form-data">
+            <div class="row g-3">
+                <div class="col-md-6"><label class="form-label" for="multipart-nombre">Nombre del monumento</label>
+                    <input class="form-control" id="multipart-nombre" name="nombre" type="text" required></div>
+                <div class="col-md-6"><label class="form-label" for="multipart-provincia">Provincia</label>
+                    <select class="form-select" id="multipart-provincia" name="provincia" required>
+                        <option value="">Selecciona una provincia</option>
+                        <option value="Almería">Almería</option>
+                        <option value="Cádiz">Cádiz</option>
+                        <option value="Córdoba">Córdoba</option>
+                        <option value="Granada">Granada</option>
+                        <option value="Huelva">Huelva</option>
+                        <option value="Jaén">Jaén</option>
+                        <option value="Málaga">Málaga</option>
+                        <option value="Sevilla">Sevilla</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="multipart-localidad">Localidad</label>
+                    <input class="form-control" id="multipart-localidad" name="localidad" type="text" required></div>
+                <div class="col-md-6"><label class="form-label" for="multipart-categoria">Categoría</label>
+                    <select class="form-select" id="multipart-categoria" name="categoria" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="Fortaleza">Fortaleza</option>
+                        <option value="Jardín">Jardín</option>
+                        <option value="Monasterio">Monasterio</option>
+                        <option value="Museo">Museo</option>
+                        <option value="Palacio">Palacio</option>
+                        <option value="Plaza">Plaza</option>
+                        <option value="Puente">Puente</option>
+                        <option value="Templo">Templo</option>
+                        <option value="Torre">Torre</option>
+                        <option value="Yacimiento">Yacimiento</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="multipart-epoca">Época histórica</label>
+                    <select class="form-select" id="multipart-epoca" name="epoca" required>
+                        <option value="">Selecciona una época</option>
+                        <option value="Antigüedad">Antigüedad</option>
+                        <option value="Contemporánea">Contemporánea</option>
+                        <option value="Edad Media">Edad Media</option>
+                        <option value="Edad Moderna">Edad Moderna</option>
+                        <option value="Prehistoria">Prehistoria</option>
+                        <option value="Siglo XX">Siglo XX</option>
+                    </select></div>
+                <div class="col-md-6"><label class="form-label" for="multipart-duracion">Duración de la visita (minutos)</label>
+                    <input class="form-control" id="multipart-duracion" name="duracion" type="number" min="1" step="1" required></div>
+                <div class="col-12"><label class="form-label" for="multipart-descripcion">Descripción</label>
+                    <textarea class="form-control" id="multipart-descripcion" name="descripcion" rows="3" required></textarea></div>
+                        <div class="col-12"><label class="form-label" for="multipart-imagen">Imagen (PNG, JPEG o WebP)</label>
+                            <input class="form-control" id="multipart-imagen" name="imagen" type="file" accept="image/png,image/jpeg,image/webp" required></div>
+                    </div>
+                    <button class="btn btn-primary mt-3" type="submit">Registrar monumento</button>
+                </form>
+                <p id="estadoFormData" class="mt-3" role="status"></p>
+            </section>
+        </div>
+
+        <h2 class="h4 mt-5">Último monumento registrado</h2>
+        <!-- Aquí se añadirá la tarjeta del monumento devuelto por el servidor. -->
+        <div id="ultimoMonumento" class="row g-4"></div>
+    </main>
+</body>
+</html>

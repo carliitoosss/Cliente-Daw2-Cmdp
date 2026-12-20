@@ -284,5 +284,27 @@
         "descripcion": "asgfasfas",
         "duracion": 124,
         "imagen": "uploads/monumento-26.png"
+    },
+    {
+        "id": 27,
+        "nombre": "Torre del Oro",
+        "provincia": "Sevilla",
+        "localidad": "Sevilla",
+        "categoria": "Torre",
+        "epoca": "Edad Media",
+        "descripcion": "Torre Bonita",
+        "duracion": 45,
+        "imagen": "img/sin-imagen.svg"
+    },
+    {
+        "id": 28,
+        "nombre": "FaroProyecto",
+        "provincia": "Huelva",
+        "localidad": "El portil",
+        "categoria": "Templo",
+        "epoca": "Contemporánea",
+        "descripcion": "fdsafas",
+        "duracion": 67,
+        "imagen": "uploads/monumento-28.png"
     }
 ]
