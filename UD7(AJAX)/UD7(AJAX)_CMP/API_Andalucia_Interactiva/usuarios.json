@@ -8,5 +8,65 @@
         "sal": "aec8daa0adf6198f6afde507bfae901b",
         "hash": "54fce6934fe7383ccdb5fc425e32f137ded0bf05a2f560c7ddfe3103df6b6667ece51acb97ff0972ce59859902124966696e61322da4b5d0006e5e68bbfd85c6",
         "favoritos": []
+    },
+    {
+        "id": 2,
+        "nombre": "asdasdasd",
+        "email": "carlosmartinezdelpino1@gmail.com",
+        "provincia": "Sevilla",
+        "foto": "uploads/usuario-2.png",
+        "sal": "21188d8ee332b011859b4bd582fe8a2c",
+        "hash": "8c3bc4ec99db3a5511016b800a37ae27bf6fe3a5dbc73fb25da65b6de890e8889f2eb5406be2b9563e172b196fa846885a7a2d5ae5b76615f5e37bb996054a7d",
+        "favoritos": []
+    },
+    {
+        "id": 3,
+        "nombre": "cacsacac",
+        "email": "daw1compartido@gmail.com",
+        "provincia": "Córdoba",
+        "foto": "uploads/usuario-3.png",
+        "sal": "bc6e6bc8356d5aabd92df7a4ae81df8c",
+        "hash": "bc7c6808c39982fad31cda745163fb66b7c8094847ab2a13c8182b28bc368b1c992f95405b5615bf810bf53171c8e245fd7fdf702ec043634610d6f3a3b6f9d4",
+        "favoritos": []
+    },
+    {
+        "id": 4,
+        "nombre": "sdadasd",
+        "email": "admin@app.local",
+        "provincia": "Cádiz",
+        "foto": "uploads/usuario-4.png",
+        "sal": "efa80f6f812de7d56e907076f178c571",
+        "hash": "5f97985b17d262e97a369919dfb740cb064aca0519b3feaecde507940f335ad20fa3ea7390a94c74f1fabff05ef8ee29af8773f2902f2089d32fa80fd739995b",
+        "favoritos": []
+    },
+    {
+        "id": 5,
+        "nombre": "sdasdfasd",
+        "email": "daw2026manana@gmail.com",
+        "provincia": "Córdoba",
+        "foto": "uploads/usuario-5.png",
+        "sal": "2f31e040db37da5a195fe50e769ec96f",
+        "hash": "e5c82bcea005cfd2f07de712e5cfdc668cb241ba5ff6ad7447abebbd1142276a90f5566d1fc0dfad5ba7e30a9af199724fbc368e9b145e8692a57edafffb1707",
+        "favoritos": []
+    },
+    {
+        "id": 6,
+        "nombre": "jsfdjsgfjsgj",
+        "email": "jose@app.local",
+        "provincia": "Córdoba",
+        "foto": "uploads/usuario-6.png",
+        "sal": "7d576026cf57d109367e68aa510d9a79",
+        "hash": "42005d8f3bc8b871b000da5d04c50e9b10fe3790d5e9357bfffa8feccd2035eb9eef3ab6f555d617ef0ae84c5d12633e58ab206f2a11442eaa33d35e7805e6da",
+        "favoritos": []
+    },
+    {
+        "id": 7,
+        "nombre": "asfafas",
+        "email": "carlos@app.local",
+        "provincia": "Huelva",
+        "foto": "uploads/usuario-7.png",
+        "sal": "8b4e9dc38f439efde8eb66cb91b73a74",
+        "hash": "3f11b2ced625520a7ae63a6baf62ccf57b6f483abaeccf66ecb61128c759c8a3f5df1be33fae61648db19da4ac1e7a3b94ce629cc746100b488fbf1a05fc6460",
+        "favoritos": []
     }
 ]
